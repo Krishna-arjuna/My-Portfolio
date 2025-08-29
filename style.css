@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: url("https://i.pinimg.com/736x/62/ed/95/62ed95e4b5e826a8b0960e54b1a11019.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #f2eaea;
+    position: relative;
+    z-index: 0;
+}
+
+/* Add an overlay so text remains readable */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.047); /* dark overlay */
+    z-index: -1; /* stays behind everything */
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+header {
+    /* background-color: #a09a9a; */
+    color: #fff;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin: 0.5rem 0;
+}
+
+.bio {
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+#skills, #projects, #contact {
+    padding: 2rem 0;
+    /* background-color: #fff; */
+    margin-top: 2rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+ul li {
+    margin: 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #333;
+    color: #fff;
+    border-radius: 20px;
+}
+
+.project {
+    margin-bottom: 2rem;
+}
+
+.project h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.project p {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+a {
+    color: #f0f0f0dc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #007bff;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 1rem;
+}
